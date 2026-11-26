@@ -1,7 +1,7 @@
 ---
 order: 8
 name: Oladotun B. Olatunji
-role: Programs Coordinator - Science
+role: Programs Coordinator - School of Science
 image: /assets/Dotun.jpg
 email: oladotun-olatunji@raissat.org
 summary: 'Oladotun Blessing Olatunji is a biotechnology researcher and Program Coordinator at the Research Applied Institute for Sustainability in Science, Agriculture and Technology (RAISSAT), where he coordinates multidisciplinary research projects, supports research teams, and contributes to scientific publications, technical reports, grant development, and research dissemination.'
