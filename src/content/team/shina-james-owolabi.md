@@ -1,7 +1,7 @@
 ---
 order: 7
 name: Shina James Owolabi
-role: Programs Coordinator - Agriculture
+role: Programs Coordinator - School of Agriculture
 image: /assets/Shina.jpg
 email: shina-owolabi@raissat.org
 summary: 'Shina James Owolabi, is a Programs Coordinator at the Research Applied institute for Sustainability in Science, Agriculture, and Technology (RAISSAT), where he coordinates multidisciplinary research projects and supports research teams, publications, and strategic collaborations.'
